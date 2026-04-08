@@ -1,0 +1,66 @@
+[2026-04-04 06:32:23,468] - sentence_transformers.SentenceTransformer - 219 - INFO - Use pytorch device_name: cpu
+[2026-04-04 06:32:23,469] - sentence_transformers.SentenceTransformer - 227 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+[2026-04-04 06:32:24,484] - httpx - 1025 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+[2026-04-04 06:32:24,527] - httpx - 1025 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json "HTTP/1.1 200 OK"
+[2026-04-04 06:32:24,789] - httpx - 1025 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+[2026-04-04 06:32:24,831] - httpx - 1025 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json "HTTP/1.1 200 OK"
+[2026-04-04 06:32:25,088] - httpx - 1025 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+[2026-04-04 06:32:25,133] - httpx - 1025 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json "HTTP/1.1 200 OK"
+[2026-04-04 06:32:25,390] - httpx - 1025 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+[2026-04-04 06:32:25,432] - httpx - 1025 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/README.md "HTTP/1.1 200 OK"
+[2026-04-04 06:32:25,701] - httpx - 1025 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+[2026-04-04 06:32:25,746] - httpx - 1025 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json "HTTP/1.1 200 OK"
+[2026-04-04 06:32:26,006] - httpx - 1025 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/sentence_bert_config.json "HTTP/1.1 307 Temporary Redirect"
+[2026-04-04 06:32:26,049] - httpx - 1025 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/sentence_bert_config.json "HTTP/1.1 200 OK"
+[2026-04-04 06:32:26,311] - httpx - 1025 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/adapter_config.json "HTTP/1.1 404 Not Found"
+[2026-04-04 06:32:26,614] - httpx - 1025 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+[2026-04-04 06:32:26,657] - httpx - 1025 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json "HTTP/1.1 200 OK"
+[2026-04-04 06:32:27,160] - httpx - 1025 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+[2026-04-04 06:32:27,205] - httpx - 1025 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json "HTTP/1.1 200 OK"
+[2026-04-04 06:32:27,472] - httpx - 1025 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+[2026-04-04 06:32:27,516] - httpx - 1025 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/tokenizer_config.json "HTTP/1.1 200 OK"
+[2026-04-04 06:32:27,796] - httpx - 1025 - INFO - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+[2026-04-04 06:32:28,078] - httpx - 1025 - INFO - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+[2026-04-04 06:32:28,420] - httpx - 1025 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/1_Pooling/config.json "HTTP/1.1 307 Temporary Redirect"
+[2026-04-04 06:32:28,464] - httpx - 1025 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/1_Pooling%2Fconfig.json "HTTP/1.1 200 OK"
+[2026-04-04 06:32:28,728] - httpx - 1025 - INFO - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+[2026-04-04 06:33:41,113] - werkzeug - 97 - WARNING -  * Debugger is active!
+[2026-04-04 06:33:41,118] - werkzeug - 97 - INFO -  * Debugger PIN: 622-318-744
+[2026-04-04 06:33:41,349] - werkzeug - 97 - INFO - 127.0.0.1 - - [04/Apr/2026 06:33:41] "OPTIONS /get_topic HTTP/1.1" 200 -
+[2026-04-04 06:33:41,352] - werkzeug - 97 - INFO - 127.0.0.1 - - [04/Apr/2026 06:33:41] "OPTIONS /get_topic HTTP/1.1" 200 -
+[2026-04-04 06:33:41,355] - werkzeug - 97 - INFO - 127.0.0.1 - - [04/Apr/2026 06:33:41] "OPTIONS /get_topic HTTP/1.1" 200 -
+[2026-04-04 06:33:41,361] - werkzeug - 97 - INFO - 127.0.0.1 - - [04/Apr/2026 06:33:41] "OPTIONS /get_topic HTTP/1.1" 200 -
+[2026-04-04 06:33:41,365] - werkzeug - 97 - INFO - 127.0.0.1 - - [04/Apr/2026 06:33:41] "OPTIONS /get_topic HTTP/1.1" 200 -
+[2026-04-04 06:33:41,368] - werkzeug - 97 - INFO - 127.0.0.1 - - [04/Apr/2026 06:33:41] "OPTIONS /get_topic HTTP/1.1" 200 -
+[2026-04-04 06:33:41,372] - werkzeug - 97 - INFO - 127.0.0.1 - - [04/Apr/2026 06:33:41] "OPTIONS /get_topic HTTP/1.1" 200 -
+[2026-04-04 06:33:41,377] - werkzeug - 97 - INFO - 127.0.0.1 - - [04/Apr/2026 06:33:41] "OPTIONS /get_topic HTTP/1.1" 200 -
+[2026-04-04 06:33:41,380] - werkzeug - 97 - INFO - 127.0.0.1 - - [04/Apr/2026 06:33:41] "OPTIONS /get_topic HTTP/1.1" 200 -
+[2026-04-04 06:33:41,383] - werkzeug - 97 - INFO - 127.0.0.1 - - [04/Apr/2026 06:33:41] "OPTIONS /get_topic HTTP/1.1" 200 -
+[2026-04-04 06:33:41,388] - werkzeug - 97 - INFO - 127.0.0.1 - - [04/Apr/2026 06:33:41] "OPTIONS /get_topic HTTP/1.1" 200 -
+[2026-04-04 06:33:41,391] - werkzeug - 97 - INFO - 127.0.0.1 - - [04/Apr/2026 06:33:41] "OPTIONS /get_topic HTTP/1.1" 200 -
+[2026-04-04 06:33:41,396] - werkzeug - 97 - INFO - 127.0.0.1 - - [04/Apr/2026 06:33:41] "OPTIONS /get_topic HTTP/1.1" 200 -
+[2026-04-04 06:33:41,400] - werkzeug - 97 - INFO - 127.0.0.1 - - [04/Apr/2026 06:33:41] "OPTIONS /get_topic HTTP/1.1" 200 -
+[2026-04-04 06:33:41,404] - werkzeug - 97 - INFO - 127.0.0.1 - - [04/Apr/2026 06:33:41] "OPTIONS /get_topic HTTP/1.1" 200 -
+[2026-04-04 06:33:41,408] - werkzeug - 97 - INFO - 127.0.0.1 - - [04/Apr/2026 06:33:41] "OPTIONS /get_topic HTTP/1.1" 200 -
+[2026-04-04 06:33:41,412] - werkzeug - 97 - INFO - 127.0.0.1 - - [04/Apr/2026 06:33:41] "OPTIONS /get_topic HTTP/1.1" 200 -
+[2026-04-04 06:33:41,417] - werkzeug - 97 - INFO - 127.0.0.1 - - [04/Apr/2026 06:33:41] "OPTIONS /get_topic HTTP/1.1" 200 -
+[2026-04-04 06:33:41,422] - werkzeug - 97 - INFO - 127.0.0.1 - - [04/Apr/2026 06:33:41] "OPTIONS /get_topic HTTP/1.1" 200 -
+[2026-04-04 06:33:41,426] - werkzeug - 97 - INFO - 127.0.0.1 - - [04/Apr/2026 06:33:41] "OPTIONS /get_topic HTTP/1.1" 200 -
+[2026-04-04 06:33:41,432] - werkzeug - 97 - INFO - 127.0.0.1 - - [04/Apr/2026 06:33:41] "OPTIONS /get_topic HTTP/1.1" 200 -
+[2026-04-04 06:33:41,435] - werkzeug - 97 - INFO - 127.0.0.1 - - [04/Apr/2026 06:33:41] "OPTIONS /get_topic HTTP/1.1" 200 -
+[2026-04-04 06:33:41,439] - werkzeug - 97 - INFO - 127.0.0.1 - - [04/Apr/2026 06:33:41] "OPTIONS /get_topic HTTP/1.1" 200 -
+[2026-04-04 06:33:41,444] - werkzeug - 97 - INFO - 127.0.0.1 - - [04/Apr/2026 06:33:41] "OPTIONS /get_topic HTTP/1.1" 200 -
+[2026-04-04 06:33:41,448] - werkzeug - 97 - INFO - 127.0.0.1 - - [04/Apr/2026 06:33:41] "OPTIONS /get_topic HTTP/1.1" 200 -
+[2026-04-04 06:33:41,451] - werkzeug - 97 - INFO - 127.0.0.1 - - [04/Apr/2026 06:33:41] "OPTIONS /get_topic HTTP/1.1" 200 -
+[2026-04-04 06:33:41,454] - werkzeug - 97 - INFO - 127.0.0.1 - - [04/Apr/2026 06:33:41] "OPTIONS /get_topic HTTP/1.1" 200 -
+[2026-04-04 06:33:41,460] - werkzeug - 97 - INFO - 127.0.0.1 - - [04/Apr/2026 06:33:41] "OPTIONS /get_topic HTTP/1.1" 200 -
+[2026-04-04 06:33:41,464] - werkzeug - 97 - INFO - 127.0.0.1 - - [04/Apr/2026 06:33:41] "OPTIONS /get_topic HTTP/1.1" 200 -
+[2026-04-04 06:34:05,991] - werkzeug - 97 - INFO - 127.0.0.1 - - [04/Apr/2026 06:34:05] "OPTIONS /get_topic HTTP/1.1" 200 -
+[2026-04-04 06:34:07,084] - httpx - 1025 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-04-04 06:34:07,107] - werkzeug - 97 - INFO - 127.0.0.1 - - [04/Apr/2026 06:34:07] "POST /get_topic HTTP/1.1" 200 -
+[2026-04-04 06:34:07,113] - werkzeug - 97 - INFO - 127.0.0.1 - - [04/Apr/2026 06:34:07] "OPTIONS /get_res HTTP/1.1" 200 -
+[2026-04-04 06:34:07,682] - httpx - 1025 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-04-04 06:34:07,722] - werkzeug - 97 - INFO - 127.0.0.1 - - [04/Apr/2026 06:34:07] "POST /get_res HTTP/1.1" 200 -
+[2026-04-04 06:34:07,729] - werkzeug - 97 - INFO - 127.0.0.1 - - [04/Apr/2026 06:34:07] "OPTIONS /questions HTTP/1.1" 200 -
+[2026-04-04 06:34:07,797] - werkzeug - 97 - INFO - 127.0.0.1 - - [04/Apr/2026 06:34:07] "[35m[1mPOST /questions HTTP/1.1[0m" 500 -
+[2026-04-04 06:35:30,557] - werkzeug - 97 - INFO -  * Detected change in 'C:\\Users\\syedb\\OneDrive\\Desktop\\Projects\\medical-chatbot\\backend\\app.py', reloading

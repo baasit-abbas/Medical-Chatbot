@@ -1,0 +1,15 @@
+langchain
+langchain-openai
+langchain-community
+langchain-huggingface
+transformers
+sentence-transformers
+flask
+python-dotenv
+pinecone-client
+langchain-pinecone
+ipykernel
+pypdf
+langchain-groq
+mysql-connector-python
+flask-cors
