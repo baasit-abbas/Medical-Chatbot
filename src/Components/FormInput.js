@@ -9,7 +9,7 @@ const FormInput = (props) => {
     <div className="text-slate-700 font-bold flex flex-col gap-1 text-2xl relative w-full">
       {props.type === "password" && (
         <div onClick={() => setisShow(!isShow)} className="absolute top-13 right-3 cursor-pointer">
-          {!isShow ? <FaEye size={25} /> : <FaEyeSlash size={25} />}
+          {isShow ? <FaEye size={25} /> : <FaEyeSlash size={25} />}
         </div>
       )}
       <label htmlFor={props.name}>

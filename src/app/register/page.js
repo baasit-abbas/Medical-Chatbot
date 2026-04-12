@@ -39,22 +39,22 @@ const Page = () => {
     else{
       await signIn('credentials',{callbackUrl:'/',...data})
       toast.success(res.message);
-      setisLoading(false)
     }
     setUsername("");
     setEmail("");
     setPassowrd("");
     setConfirm("");
+    setisLoading(false)
   };
 
   return (
     <div className="bg-amber-50 flex flex-col items-center justify-center gap-10 w-full h-screen">
-      <h1 className="font-bold text-6xl text-slate-700 w-[60%] text-center">
+      <h1 className="font-bold md:text-6xl text-4xl text-slate-700 md:w-[60%] w-full text-center">
         Create Your Account
       </h1>
       <form
         onSubmit={handleSubmit}
-        className="login border-2 border-slate-300 rounded-md p-4 w-[60%] flex flex-col gap-2 items-center"
+        className="login border-2 border-slate-300 rounded-md p-4 md:w-[60%] w-full flex flex-col md:gap-2 gap-6 items-center"
       >
         <FormInput
           name={"Username"}

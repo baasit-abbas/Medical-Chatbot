@@ -1,0 +1,73 @@
+[2026-04-12 05:48:39,469] - sentence_transformers.SentenceTransformer - 219 - INFO - Use pytorch device_name: cpu
+[2026-04-12 05:48:39,470] - sentence_transformers.SentenceTransformer - 227 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+[2026-04-12 05:48:40,767] - httpx - 1025 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+[2026-04-12 05:48:40,881] - httpx - 1025 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json "HTTP/1.1 200 OK"
+[2026-04-12 05:48:41,230] - httpx - 1025 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+[2026-04-12 05:48:41,348] - httpx - 1025 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json "HTTP/1.1 200 OK"
+[2026-04-12 05:48:41,696] - httpx - 1025 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+[2026-04-12 05:48:41,810] - httpx - 1025 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json "HTTP/1.1 200 OK"
+[2026-04-12 05:48:42,150] - httpx - 1025 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+[2026-04-12 05:48:42,263] - httpx - 1025 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/README.md "HTTP/1.1 200 OK"
+[2026-04-12 05:48:42,605] - httpx - 1025 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+[2026-04-12 05:48:42,721] - httpx - 1025 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json "HTTP/1.1 200 OK"
+[2026-04-12 05:48:43,068] - httpx - 1025 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/sentence_bert_config.json "HTTP/1.1 307 Temporary Redirect"
+[2026-04-12 05:48:43,184] - httpx - 1025 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/sentence_bert_config.json "HTTP/1.1 200 OK"
+[2026-04-12 05:48:43,551] - httpx - 1025 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/adapter_config.json "HTTP/1.1 404 Not Found"
+[2026-04-12 05:48:43,904] - httpx - 1025 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+[2026-04-12 05:48:44,018] - httpx - 1025 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json "HTTP/1.1 200 OK"
+[2026-04-12 05:48:44,591] - httpx - 1025 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+[2026-04-12 05:48:44,708] - httpx - 1025 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json "HTTP/1.1 200 OK"
+[2026-04-12 05:48:45,054] - httpx - 1025 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+[2026-04-12 05:48:45,169] - httpx - 1025 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/tokenizer_config.json "HTTP/1.1 200 OK"
+[2026-04-12 05:48:45,536] - httpx - 1025 - INFO - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+[2026-04-12 05:48:45,916] - httpx - 1025 - INFO - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+[2026-04-12 05:48:46,325] - httpx - 1025 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/1_Pooling/config.json "HTTP/1.1 307 Temporary Redirect"
+[2026-04-12 05:48:46,439] - httpx - 1025 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/1_Pooling%2Fconfig.json "HTTP/1.1 200 OK"
+[2026-04-12 05:48:46,781] - httpx - 1025 - INFO - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+[2026-04-12 05:49:56,493] - werkzeug - 97 - WARNING -  * Debugger is active!
+[2026-04-12 05:49:56,501] - werkzeug - 97 - INFO -  * Debugger PIN: 622-318-744
+[2026-04-12 05:53:39,113] - werkzeug - 97 - INFO - 127.0.0.1 - - [12/Apr/2026 05:53:39] "OPTIONS /questions HTTP/1.1" 200 -
+[2026-04-12 05:53:39,591] - werkzeug - 97 - INFO - 127.0.0.1 - - [12/Apr/2026 05:53:39] "GET /questions HTTP/1.1" 200 -
+[2026-04-12 05:53:45,151] - werkzeug - 97 - INFO - 127.0.0.1 - - [12/Apr/2026 05:53:45] "OPTIONS /get_res HTTP/1.1" 200 -
+[2026-04-12 05:53:48,083] - httpx - 1025 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-04-12 05:53:48,122] - werkzeug - 97 - INFO - 127.0.0.1 - - [12/Apr/2026 05:53:48] "POST /get_res HTTP/1.1" 200 -
+[2026-04-12 05:53:48,129] - werkzeug - 97 - INFO - 127.0.0.1 - - [12/Apr/2026 05:53:48] "OPTIONS /get_topic HTTP/1.1" 200 -
+[2026-04-12 05:53:50,144] - httpx - 1025 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-04-12 05:53:50,160] - werkzeug - 97 - INFO - 127.0.0.1 - - [12/Apr/2026 05:53:50] "POST /get_topic HTTP/1.1" 200 -
+[2026-04-12 05:53:50,348] - werkzeug - 97 - INFO - 127.0.0.1 - - [12/Apr/2026 05:53:50] "OPTIONS /questions HTTP/1.1" 200 -
+[2026-04-12 05:53:50,406] - werkzeug - 97 - INFO - 127.0.0.1 - - [12/Apr/2026 05:53:50] "POST /questions HTTP/1.1" 200 -
+[2026-04-12 05:54:01,345] - werkzeug - 97 - INFO - 127.0.0.1 - - [12/Apr/2026 05:54:01] "OPTIONS /get_res HTTP/1.1" 200 -
+[2026-04-12 05:54:01,508] - httpx - 1025 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-04-12 05:54:02,382] - httpx - 1025 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-04-12 05:54:02,384] - werkzeug - 97 - INFO - 127.0.0.1 - - [12/Apr/2026 05:54:02] "POST /get_res HTTP/1.1" 200 -
+[2026-04-12 05:54:02,440] - werkzeug - 97 - INFO - 127.0.0.1 - - [12/Apr/2026 05:54:02] "OPTIONS /questions HTTP/1.1" 200 -
+[2026-04-12 05:54:02,465] - werkzeug - 97 - INFO - 127.0.0.1 - - [12/Apr/2026 05:54:02] "POST /questions HTTP/1.1" 200 -
+[2026-04-12 05:54:18,991] - werkzeug - 97 - INFO - 127.0.0.1 - - [12/Apr/2026 05:54:18] "OPTIONS /get_res HTTP/1.1" 200 -
+[2026-04-12 05:54:19,211] - httpx - 1025 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-04-12 05:54:19,872] - httpx - 1025 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-04-12 05:54:19,874] - werkzeug - 97 - INFO - 127.0.0.1 - - [12/Apr/2026 05:54:19] "POST /get_res HTTP/1.1" 200 -
+[2026-04-12 05:54:19,937] - werkzeug - 97 - INFO - 127.0.0.1 - - [12/Apr/2026 05:54:19] "OPTIONS /questions HTTP/1.1" 200 -
+[2026-04-12 05:54:19,964] - werkzeug - 97 - INFO - 127.0.0.1 - - [12/Apr/2026 05:54:19] "POST /questions HTTP/1.1" 200 -
+[2026-04-12 05:54:42,010] - werkzeug - 97 - INFO - 127.0.0.1 - - [12/Apr/2026 05:54:42] "OPTIONS /get_res HTTP/1.1" 200 -
+[2026-04-12 05:54:42,173] - httpx - 1025 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-04-12 05:54:42,658] - httpx - 1025 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-04-12 05:54:42,661] - werkzeug - 97 - INFO - 127.0.0.1 - - [12/Apr/2026 05:54:42] "POST /get_res HTTP/1.1" 200 -
+[2026-04-12 05:54:42,726] - werkzeug - 97 - INFO - 127.0.0.1 - - [12/Apr/2026 05:54:42] "OPTIONS /questions HTTP/1.1" 200 -
+[2026-04-12 05:54:42,750] - werkzeug - 97 - INFO - 127.0.0.1 - - [12/Apr/2026 05:54:42] "POST /questions HTTP/1.1" 200 -
+[2026-04-12 05:54:54,957] - werkzeug - 97 - INFO - 127.0.0.1 - - [12/Apr/2026 05:54:54] "OPTIONS /get_res HTTP/1.1" 200 -
+[2026-04-12 05:54:55,119] - httpx - 1025 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-04-12 05:54:55,569] - httpx - 1025 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-04-12 05:54:55,571] - werkzeug - 97 - INFO - 127.0.0.1 - - [12/Apr/2026 05:54:55] "POST /get_res HTTP/1.1" 200 -
+[2026-04-12 05:54:55,631] - werkzeug - 97 - INFO - 127.0.0.1 - - [12/Apr/2026 05:54:55] "OPTIONS /questions HTTP/1.1" 200 -
+[2026-04-12 05:54:55,673] - werkzeug - 97 - INFO - 127.0.0.1 - - [12/Apr/2026 05:54:55] "POST /questions HTTP/1.1" 200 -
+[2026-04-12 05:56:00,699] - werkzeug - 97 - INFO - 127.0.0.1 - - [12/Apr/2026 05:56:00] "OPTIONS /questions HTTP/1.1" 200 -
+[2026-04-12 05:56:00,741] - werkzeug - 97 - INFO - 127.0.0.1 - - [12/Apr/2026 05:56:00] "GET /questions HTTP/1.1" 200 -
+[2026-04-12 05:56:04,565] - werkzeug - 97 - INFO - 127.0.0.1 - - [12/Apr/2026 05:56:04] "OPTIONS /get_res HTTP/1.1" 200 -
+[2026-04-12 05:56:04,741] - httpx - 1025 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-04-12 05:56:06,862] - httpx - 1025 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-04-12 05:56:06,866] - werkzeug - 97 - INFO - 127.0.0.1 - - [12/Apr/2026 05:56:06] "POST /get_res HTTP/1.1" 200 -
+[2026-04-12 05:56:06,873] - werkzeug - 97 - INFO - 127.0.0.1 - - [12/Apr/2026 05:56:06] "OPTIONS /get_topic HTTP/1.1" 200 -
+[2026-04-12 05:56:08,852] - httpx - 1025 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-04-12 05:56:08,859] - werkzeug - 97 - INFO - 127.0.0.1 - - [12/Apr/2026 05:56:08] "POST /get_topic HTTP/1.1" 200 -
+[2026-04-12 05:56:08,996] - werkzeug - 97 - INFO - 127.0.0.1 - - [12/Apr/2026 05:56:08] "OPTIONS /questions HTTP/1.1" 200 -
+[2026-04-12 05:56:09,027] - werkzeug - 97 - INFO - 127.0.0.1 - - [12/Apr/2026 05:56:09] "POST /questions HTTP/1.1" 200 -

@@ -3,6 +3,7 @@ import GitHubProviders from "next-auth/providers/github"
 import { User } from "../models/user";
 import { ConnectToDataBase } from "./db";
 import bcrypt from 'bcrypt'
+import { convertReusedFlightRouterStateToRouteTree } from "next/dist/client/components/segment-cache/cache";
 
 export const AuthOptions = {
     providers:[
@@ -51,10 +52,10 @@ export const AuthOptions = {
             }
             return true
         },
-        async jwt({token,user}){
+        async jwt({user,token}){
             await ConnectToDataBase()
             if (user){
-                const dbUser = User.findOne({username:user.name,email:user.email})
+                const dbUser = await User.findOne({username:user.name,email:user.email})
                 token.id = dbUser._id
                 token.name = dbUser.username
                 token.email = dbUser.email

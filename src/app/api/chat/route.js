@@ -8,8 +8,8 @@ export async function GET(){
     if (!session){
         return NextResponse.json({'error':'User is not logged in'},{status:401})
     }
-    const id = session.user.id
-    const data = await Chats.find({user:id}).sort({createdAt : -1})
+    const id = session.id
+    const data = await Chats.find({user:id}).sort({position:1})
     const allTopics = data.map(t => [t._id,t.topic])
     return NextResponse.json({'topics':allTopics},{status:200})
 }
@@ -20,10 +20,11 @@ export async function POST(req){
         return NextResponse.json({'error':'User is not logged in'},{status:401})
     }
     const data = await req.json()
-    const {topic} = data
-    const id = session.user.id
+    const {topic,position} = data
+    const id = session.id
     try{
-        await Chats.create({user:id,topic:topic})
+
+        await Chats.create({user:id,topic:topic,position:position})
     }
     catch(error){
         return NextResponse.json({error:'Unable to post data in chats'},{status:400})
@@ -36,9 +37,15 @@ export async function PUT(req){
     if (!session){
         return NextResponse.json({error:'User is not logged in'},{status:401})
     }
-    const id = session.user.id
+    const id = session.id
     const data = await req.json()
-    const {_id,new_topic} = data
+    const {_id,new_topic,positions} = data
+    if (Array.isArray(positions)){
+        positions.forEach(async (item) => {
+            await Chats.updateOne({user:id,_id:item[1]},{$set:{position:Number(item[0])}})
+        })
+        return NextResponse.json({message:'Changed the positions'},{status:200})
+    }
     try{
         await Chats.updateOne({user:id,_id:_id},{$set:{topic:new_topic}})
     }
@@ -53,14 +60,14 @@ export async function DELETE(req){
     if (!session){
         return NextResponse.json({error:'User is not logged in'},{status:401})
     }
-    const id = session.user.id
+    const id = session.id
     const data = await req.json()
     const topic = data.id
     try{
-        await Chats.deleteOne({user:id,_id:id})
+        await Chats.deleteOne({user:id,_id:topic})
     }
     catch(error){
         return NextResponse.json({error:`Unable to delete ${topic}`},{status:400})
     }
-    return NextResponse.json({message:`${topic} Deleted successsfuly`},{status:200})
+    return NextResponse.json({message:`Deleted successsfuly`},{status:200})
 }

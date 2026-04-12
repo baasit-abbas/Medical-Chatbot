@@ -7,14 +7,14 @@ import { signOut, useSession } from "next-auth/react";
 export default function Home() {
   const { data: session, status } = useSession();
   return (
-    <div className="bg-linear-to-r from-blue-700 to-blue-400 h-screen flex justify-between items-center">
-      <div className="flex flex-col leading-relaxed">
-        <h2 className="font-bold text-gray-200 bg-linear-to-r from-blue-600 to-blue-500 pl-15 p-1 text-5xl">
+    <div className="bg-linear-to-r from-blue-700 to-blue-400 h-screen flex md:flex-row flex-col md:justify-between justify-center items-center gap-5 md:gap-0">
+      <div className="flex flex-col md:leading-relaxed leading-7">
+        <h2 className="font-bold text-gray-200 bg-linear-to-r from-blue-600 to-blue-500 pl-15 p-1 text-3xl md:text-5xl">
           Expolre the future of
         </h2>
         <div className="pl-15 font-bold text-gray-300">
-          <h1 className="text-8xl">Chatbots</h1>
-          <h1 className="text-7xl">in Healthcare</h1>
+          <h1 className="text-5xl md:text-8xl">Chatbots</h1>
+          <h1 className="text-4xl md:text-7xl">in Healthcare</h1>
         </div>
       </div>
       <div>
@@ -34,7 +34,7 @@ export default function Home() {
           </div>
         )}
       </div>
-      <div className="w-100 h-100 pr-18">
+      <div className="md:w-100 md:h-100 md:pr-18 w-80 h-80">
         <img className="rounded-full " src="/doctor.gif" alt="" />
       </div>
     </div>

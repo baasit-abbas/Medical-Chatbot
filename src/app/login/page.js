@@ -25,7 +25,7 @@ const Page = () => {
       callbackUrl: "/",
       ...data});
     setisLoading(false);
-    if (res.ok) {
+    if (res) {
       toast.success("Logged In Successfully");
     } else {
       toast.error("Invalid Username , Email or Password");
@@ -37,16 +37,16 @@ const Page = () => {
 
   const handleGithub = async () => {
     setisLoading(true)
-    await signIn('github',{callbackUrl:'/',redirect:false})
+    await signIn('github',{callbackUrl:'/'})
   }
 
   return (
-    <div className="flex flex-col items-center justify-center gap-5 bg-gray-300 h-screen">
-      <h1 className="text-6xl font-bold text-slate-700">
+    <div className="flex flex-col items-center justify-center gap-5 bg-gray-300 h-screen md:p-0 p-1">
+      <h1 className="md:text-6xl text-4xl font-bold text-slate-700">
         Enter Your Credentials
       </h1>
       <form
-        className="w-[60%] border-2 rounded-md border-purple-400 p-3 flex flex-col gap-4 items-center"
+        className="md:w-[60%] w-full border-2 rounded-md border-purple-400 p-3 flex flex-col md:gap-4 gap-6 items-center"
         onSubmit={handleSubmit}
       >
         <FormInput

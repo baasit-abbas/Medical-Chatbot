@@ -9,7 +9,7 @@ const HomeBtn = (props) => {
           onClick={() => {
             router.push(props.href);
           }}
-          className="px-8 py-7 rounded-full font-bold text-xl bg-linear-to-r from-blue-600 to-blue-300 cursor-pointer hover:from-blue-300 hover:to-blue-600"
+          className="md:px-8 md:py-7 px-4 py-3 rounded-full font-bold text-xl bg-linear-to-r from-blue-600 to-blue-300 cursor-pointer hover:from-blue-300 hover:to-blue-600"
         >
           {props.name}
     </button>
